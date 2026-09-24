@@ -9,25 +9,15 @@
   education3: PhD, Virginia Tech
   education4: IEEE Fellow, IET Fellow
 
-- name: Hang Shuai [📄](https://sites.google.com/view/hangshuai/home?authuser=0)
+- name: Chenchen Li
   member_type: staff
-  photo: HangShuai.jpg
-  info: Research Assistant Professor of CURENT since Oct 2022
-  email: hshuai1@utk.edu
+  photo: ChenchenLi.jpg
+  info: Post-Doctoral Research Associate
+  email: cli66@vols.utk.edu
   number_educ: 3
-  education1: PhD in 2019, Huazhong University of Science and Technology
-  education2: MS in 2015, Huazhong University of Science and Technology
-  education3: BS in 2013, Wuhan Institute of Technology
-
-- name: Sufan Jiang
-  member_type: staff
-  photo: SufanJiang.png
-  info: Research Scientist since Nov 2022
-  email: sjiang22@utk.edu
-  number_educ: 3
-  education1: PhD in 2022, Southeast University
-  education2: MS in 2017, Southeast University
-  education3: BS in 2014, Southeast University
+  education1: PhD in 2026, University of Tennessee
+  education2: MS in 2022, North China Electric Power University
+  education3: BS in 2019, North China Electric Power University
 
 
 - name: Jian Han
