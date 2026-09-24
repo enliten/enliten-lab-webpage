@@ -146,7 +146,6 @@ Navigate to [Faculty](#faculty), [Staff](#staff), [Graduate Students](#graduate-
 
 ---
 ## Graduate Students
-### 10 PhD students, 2 MS students
 
 {% assign number_printed = 0 %}
 {% for member in site.data.team_members %}
