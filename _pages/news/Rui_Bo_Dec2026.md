@@ -6,6 +6,9 @@ sitemap: false
 permalink: /news/Rui_Bo_Dec2026.html
 ---
 
+# ENLITEN Alumnus Dr. Rui Bo Named IEEE Fellow, Class of 2027
+{:.no_toc}
+
 Dr. Rui Bo, an alumnus of the ENLITEN Group at the University of Tennessee, Knoxville (UTK), has been elevated to the grade of IEEE Fellow (Class of 2027), for his contributions to electricity market price modeling and economic transmission planning. IEEE Fellow is the highest grade of IEEE membership and one of the most prestigious honors in the engineering profession.
 
 <p style="text-align: center;">
